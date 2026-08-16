@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f2;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* Home Hero */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: #e8f0df;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.small-title {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* Buttons */
+
+.btn,
+.buy-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #222;
+    color: white;
+    border: none;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Products */
+
+.products-section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.products-section h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    margin-bottom: 40px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    margin-bottom: 15px;
+}
+
+.price,
+.product-price {
+    font-size: 22px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+
+/* Product Detail Page */
+
+.product-detail {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 30px;
+}
+
+.product-detail-image {
+    flex: 1;
+}
+
+.product-detail-image img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-detail-content {
+    flex: 1;
+}
+
+.product-detail-content h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.product-detail-content p {
+    margin-bottom: 15px;
+}
+
+
+
+.product-information {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+}
+
+.product-information h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.product-information ul {
+    padding-left: 25px;
+}
+
+
+/* Related Products */
+
+.related-products {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.related-products h2 {
+    margin-bottom: 15px;
+}
+
+.related-products p {
+    margin-bottom: 20px;
+}
+
+
+/* About */
+
+.about-section {
+    padding: 70px 15%;
+    background: white;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+
+/* Contact */
+
+.contact-section {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.contact-section h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    margin-bottom: 25px;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #222;
+    color: white;
+    margin-top: 40px;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 900px) {
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-detail {
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .product-detail {
+        flex-direction: column;
+        margin: 30px auto;
+    }
+
+    .product-detail-content h1 {
+        font-size: 32px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
