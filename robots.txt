@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mounisha63.github.io/Digital-Marketing/sitemap.xml
